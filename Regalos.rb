@@ -32,11 +32,11 @@
   #--------------------------------------------------------------------------
   {
     :codes => [
-      "GFT3-PKMN-EEVE-AAAA"
+      "SHEW-PKMN-RA34-SEWW"
     ],
     :enabled => true,
-    :start_date => "2026-08-21",
-    :end_date => "2026-08-20",
+    :start_date => "2026-12-02",
+    :end_date => "2026-12-20",
     :name => "Eevee especial",
     :type => :pokemon,
     :species => :EEVEE,
