@@ -40,7 +40,7 @@
     :name => "Eevee especial",
     :type => :pokemon,
     :species => :EEVEE,
-    :level => 10,
+    :level => 5,
     :shiny => false,
     :description => "Un Eevee recibido por Regalo Misterioso."
   },
@@ -130,5 +130,25 @@
       { :type => :item, :item => :GUIJARRO, :quantity => 20, },
       { :type => :item, :item => :REDAPRICORN, :quantity => 20, }
     ]
+  },
+  #--------------------------------------------------------------------------
+  # EJEMPLO 6: Llaves Gacha
+  #--------------------------------------------------------------------------
+  {
+    :codes => [
+      "P0D3-SU3R-D3SG-RA26"
+    ],
+    :enabled => true,
+    :start_date => nil,
+    :end_date => nil,
+    :name => "El poder de la suerte",
+    :type => :bundle,
+    :description => "Llaves gacha y fichas para la suerte.",
+    :rewards => [
+      { :type => :item, :item => :LLAVEGACHA, :quantity => 10, },
+      { :type => :item, :item => :FICHAJUEGO, :quantity => 2, }
+    ]
   }
+]
+
 ]
