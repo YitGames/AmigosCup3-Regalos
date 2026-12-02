@@ -78,7 +78,7 @@
     "Y1TG-UN1C-0REG-AL01"
   ],
 
-  :enabled => false,
+  :enabled => true,
 
   :start_date => nil,
   :end_date => nil,
@@ -111,6 +111,24 @@
       { :type => :recipe, :recipe_id => :ESPIRAL_CARACOLA },
       { :type => :outfit, :outfit_id => 6 },
       { :type => :pokemon, :species => :WINSHELL, :level => 5, :shiny => false }
+    ]
+  },
+  #--------------------------------------------------------------------------
+  # EJEMPLO 5: tu Pack de Bienvenida
+  #--------------------------------------------------------------------------
+  {
+    :codes => [
+      "T0NT-0QU1-ENL0-LEA5"
+    ],
+    :enabled => true,
+    :start_date => nil,
+    :end_date => nil,
+    :name => "Materiales de Bienvenida",
+    :type => :bundle,
+    :description => "Materiales útiles para el inicio del juego.",
+    :rewards => [
+      { :type => :item, :item => :GUIJARRO, :quantity => 20, },
+      { :type => :item, :item => :REDAPRICORN, :quantity => 20, }
     ]
   }
 ]
