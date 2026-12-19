@@ -36,7 +36,7 @@
     ],
     :enabled => true,
     :start_date => "2026-12-02",
-    :end_date => "2026-12-20",
+    :end_date => "2026-12-22",
     :name => "Eevee especial",
     :type => :pokemon,
     :species => :EEVEE,
